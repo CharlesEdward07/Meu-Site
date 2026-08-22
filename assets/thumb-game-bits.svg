@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-label="Arte abstrata de jogo arcade">
+  <rect width="960" height="600" fill="#d79b21"/>
+  <path d="M0 500h960" stroke="#191714" stroke-width="22"/>
+  <path d="M120 120h120v120H120zM360 80h90v90h-90zM710 155h140v140H710z" fill="#fff8e8" stroke="#191714" stroke-width="16"/>
+  <path d="M210 440c60-130 168-196 324-198 116-2 210 24 282 78" fill="none" stroke="#191714" stroke-width="20" stroke-linecap="round"/>
+  <circle cx="258" cy="438" r="48" fill="#b7f04a" stroke="#191714" stroke-width="16"/>
+  <circle cx="672" cy="332" r="36" fill="#be4b31" stroke="#191714" stroke-width="14"/>
+</svg>

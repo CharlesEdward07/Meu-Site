@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-label="Arte abstrata de mapa de jogo">
+  <rect width="960" height="600" fill="#587665"/>
+  <path d="M96 86h270v180H96zM438 78h426v130H438zM164 332h210v178H164zM470 284h318v236H470z" fill="#fff8e8" stroke="#191714" stroke-width="18"/>
+  <path d="M366 176h72M374 421h96M648 208v76" stroke="#191714" stroke-width="18"/>
+  <path d="M586 378l72-52 72 52-72 52z" fill="#b7f04a" stroke="#191714" stroke-width="16"/>
+  <circle cx="236" cy="176" r="36" fill="#be4b31" stroke="#191714" stroke-width="14"/>
+</svg>
